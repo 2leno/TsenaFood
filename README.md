@@ -2,25 +2,21 @@
 
 ## Installation
 
-Install the application dependencies by running:
-
 ```sh
+git clone https://github.com/2leno/TsenaFood.git
+cd TsenaFood
 npm install
 ```
 
-## Development
+## Démarrer le serveur API (json-server)
 
-Start the application in development mode by running:
+```sh
+npx json-server db.json --port 3002
+```
+
+## Démarrer l'application React:
 
 ```sh
 npm run dev
-```
-
-## Production
-
-Build the application in production mode by running:
-
-```sh
-npm run build
 ```
 
